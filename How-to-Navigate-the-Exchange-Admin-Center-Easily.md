@@ -1,6 +1,6 @@
 Getting comfortable with the Exchange Admin Center can feel overwhelming at first, especially if you are new to managing email and user settings. Fortunately, with a clear approach and an understanding of its layout, navigating the platform becomes much simpler. By breaking down the essentials into manageable steps, you can handle tasks efficiently while gaining confidence in using the system.
 
-<img width="1024" height="647" alt="How to Navigate the Exchange Admin Center Easily" src="https://github.com/user-attachments/assets/dd6cb617-57f1-48c1-80ae-cfe75a58e4ea" />
+<img width="924" height="547" alt="How to Navigate the Exchange Admin Center Easily" src="https://github.com/user-attachments/assets/dd6cb617-57f1-48c1-80ae-cfe75a58e4ea" />
 
 ## Understanding the Layout
 The first step in using the [Exchange Admin Center](https://www.stellarinfo.com/blog/how-to-access-exchange-admin-center/) effectively is familiarizing yourself with its layout. The dashboard is designed to present the most important sections in a straightforward way, so you can quickly move between areas without confusion. Spending time exploring the different sections allows you to see how they connect, making it easier to recall where to go when specific changes are needed. This early orientation will save time and reduce errors later.
