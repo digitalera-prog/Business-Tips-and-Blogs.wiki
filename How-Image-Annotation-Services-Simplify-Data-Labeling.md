@@ -1,6 +1,6 @@
 Data labelling sits at the heart of modern artificial intelligence, shaping the quality and accuracy of the systems we rely on every day. While it may seem like a behind-the-scenes task, its influence is enormous. Models trained on clean, organised, and clearly labelled data tend to perform far better than those built on messy inputs. This is where image annotation services come into play, offering a practical way to streamline work that would otherwise consume far more time and effort.
 
-[image-annotation-service](https://www.labelvisor.com/content/images/size/w1200/2022/11/annotation.jpg)
+![image-annotation-services](https://www.labelvisor.com/content/images/size/w1200/2022/11/annotation.jpg)
 
 ## Making Complex Tasks More Manageable
 
